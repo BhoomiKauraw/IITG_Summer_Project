@@ -1,0 +1,4 @@
+Customer_Segment,Total_Customers,Avg_Age,Avg_Spend_USD,Avg_Previous_Purchases,Avg_Loyalty_Score,Avg_Satisfaction_Score,Avg_Discount_Independence,Pct_Subscribed
+"High Value",1288,44.7,59.45,35.7,0.638,0.567,0.646,60.7
+"Medium Value",1307,43.8,60.32,27.9,0.436,0.45,0.732,20.5
+"Low Value",1305,43.7,59.52,12.6,0.218,0.345,0.614,0.2

@@ -1,0 +1,21 @@
+Tenure_Group,Category,Frequency_of_Purchases,Customer_Count,Avg_Prev_Purchases,Avg_Value_Score
+"High Tenure",Outerwear,Bi-Weekly,23,39.4,0.656
+"High Tenure",Outerwear,Annually,16,39.1,0.524
+"High Tenure",Outerwear,Weekly,23,38.9,0.706
+"High Tenure",Accessories,"Every 3 Months",95,38.7,0.534
+"High Tenure",Clothing,"Every 3 Months",128,38.3,0.56
+"High Tenure",Accessories,Weekly,95,38.3,0.674
+"High Tenure",Footwear,Quarterly,50,38.1,0.556
+"High Tenure",Outerwear,Quarterly,28,38.1,0.533
+"High Tenure",Outerwear,Fortnightly,25,38.0,0.643
+"High Tenure",Accessories,Annually,93,37.9,0.506
+"High Tenure",Clothing,Quarterly,137,37.8,0.525
+"High Tenure",Accessories,Bi-Weekly,85,37.6,0.614
+"High Tenure",Outerwear,"Every 3 Months",22,37.5,0.549
+"High Tenure",Clothing,Bi-Weekly,131,37.5,0.636
+"High Tenure",Accessories,Monthly,92,37.4,0.594
+"High Tenure",Accessories,Quarterly,107,37.4,0.533
+"High Tenure",Outerwear,Monthly,27,37.2,0.597
+"High Tenure",Clothing,Fortnightly,118,37.1,0.627
+"High Tenure",Accessories,Fortnightly,82,37.0,0.612
+"High Tenure",Footwear,Weekly,46,36.9,0.672

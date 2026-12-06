@@ -1,0 +1,15 @@
+Tenure_Group,Frequency_of_Purchases,Customer_Count,Avg_Spend,Avg_Loyalty,Avg_Prev_Purchases
+"High Tenure",Quarterly,322,60.19,0.541,37.7
+"High Tenure",Weekly,290,58.79,0.565,37.3
+"High Tenure","Every 3 Months",289,61.02,0.568,38.2
+"High Tenure",Monthly,285,58.94,0.554,36.9
+"High Tenure",Fortnightly,284,60.61,0.559,37.0
+"High Tenure",Annually,275,59.72,0.551,37.1
+"High Tenure",Bi-Weekly,269,60.59,0.561,37.6
+"Low Tenure",Annually,297,60.59,0.308,12.9
+"Low Tenure","Every 3 Months",295,59.16,0.285,12.0
+"Low Tenure",Bi-Weekly,278,60.79,0.276,12.4
+"Low Tenure",Monthly,268,59.74,0.299,12.9
+"Low Tenure",Fortnightly,258,57.34,0.295,12.3
+"Low Tenure",Weekly,249,59.18,0.295,12.3
+"Low Tenure",Quarterly,241,59.71,0.297,12.3

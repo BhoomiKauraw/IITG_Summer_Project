@@ -1,0 +1,11 @@
+Gender,Subscription_Status,Loyalty_Tier,Satisfaction_Flag,Customer_Count,Avg_Repeat_Purchases,Avg_Value_Score
+Male,No,"High Loyalty",Unsatisfied,49,48.3,0.556
+Female,No,"High Loyalty",Unsatisfied,32,47.6,0.593
+Male,No,"High Loyalty",Satisfied,233,43.8,0.548
+Female,No,"High Loyalty",Satisfied,170,43.8,0.579
+Male,No,"Medium Loyalty",Unsatisfied,321,36.1,0.493
+Female,No,"Medium Loyalty",Unsatisfied,253,35.7,0.524
+Male,Yes,"High Loyalty",Satisfied,688,31.4,0.691
+Male,Yes,"High Loyalty",Unsatisfied,128,31.0,0.692
+Female,No,"Medium Loyalty",Satisfied,210,27.9,0.469
+Male,No,"Medium Loyalty",Satisfied,280,27.2,0.428

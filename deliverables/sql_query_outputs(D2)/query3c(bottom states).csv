@@ -1,0 +1,11 @@
+Profile_Type,State,Customers,Avg_Spend,Avg_Independence,Geo_Score
+"Discount Dependent",Wisconsin,75,55.95,0.607,33.94
+"Discount Dependent",Indiana,79,58.92,0.595,35.06
+"Discount Dependent",Oregon,74,57.34,0.611,35.06
+"Discount Dependent",Delaware,86,55.33,0.648,35.87
+"Discount Dependent",Oklahoma,75,58.35,0.62,36.17
+"Discount Dependent",Florida,68,55.85,0.654,36.55
+"Discount Dependent","South Carolina",76,58.41,0.635,37.08
+"Discount Dependent",Maryland,86,55.76,0.666,37.12
+"Discount Dependent",Massachusetts,72,60.89,0.615,37.42
+"Discount Dependent",Louisiana,84,57.71,0.649,37.45

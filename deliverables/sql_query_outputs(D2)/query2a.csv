@@ -1,0 +1,9 @@
+Tenure_Group,Category,Customer_Count,Avg_Spend,Avg_Rating,Avg_Loyalty
+"High Tenure (>=25 purchases)",Clothing,891,60.91,3.74,0.55
+"High Tenure (>=25 purchases)",Accessories,649,59.48,3.78,0.557
+"High Tenure (>=25 purchases)",Footwear,310,60.14,3.77,0.564
+"High Tenure (>=25 purchases)",Outerwear,164,56.60,3.73,0.579
+"Low Tenure (<25 purchases)",Clothing,846,59.09,3.7,0.291
+"Low Tenure (<25 purchases)",Accessories,591,60.23,3.76,0.3
+"Low Tenure (<25 purchases)",Footwear,289,60.38,3.82,0.299
+"Low Tenure (<25 purchases)",Outerwear,160,57.76,3.76,0.274

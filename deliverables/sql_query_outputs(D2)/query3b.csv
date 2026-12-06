@@ -1,0 +1,5 @@
+Demand_Profile,Total_Customers,Num_States,Avg_Spend,Avg_Independence,Avg_Geo_Score
+"Organic High Value",7,7,63.15,0.699,44.15
+"Organic Moderate",5,5,62.38,0.675,42.08
+"Discount-Driven High Volume",13,13,61.72,0.645,39.8
+"Discount-Driven Low Spend",25,25,57.33,0.663,37.99

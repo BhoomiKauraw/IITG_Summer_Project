@@ -1,0 +1,22 @@
+Customer_Segment,Frequency_of_Purchases,Customer_Count,Avg_Value_Score,Avg_Prev_Purchases
+"High Value",Weekly,327,0.675,32.7
+"High Value",Fortnightly,235,0.667,34.4
+"High Value",Bi-Weekly,222,0.674,36.0
+"High Value",Monthly,178,0.656,36.9
+"High Value","Every 3 Months",130,0.657,39.3
+"High Value",Quarterly,121,0.651,39.2
+"High Value",Annually,75,0.661,37.2
+"Medium Value",Annually,243,0.463,30.1
+"Medium Value",Quarterly,243,0.482,30.9
+"Medium Value","Every 3 Months",207,0.488,29.6
+"Medium Value",Monthly,180,0.492,27.4
+"Medium Value",Fortnightly,160,0.491,26.3
+"Medium Value",Bi-Weekly,152,0.49,25.1
+"Medium Value",Weekly,122,0.462,21.0
+"Low Value",Annually,254,0.264,15.5
+"Low Value","Every 3 Months",247,0.277,13.5
+"Low Value",Quarterly,199,0.284,14.5
+"Low Value",Monthly,195,0.315,12.7
+"Low Value",Bi-Weekly,173,0.336,10.1
+"Low Value",Fortnightly,147,0.334,9.6
+"Low Value",Weekly,90,0.35,7.0
